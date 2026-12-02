@@ -9,7 +9,7 @@ readme = "README.org"
 python = ">=3.12,<3.13"
 pyrobosim = "^4.3.4"
 gymnasium = "^1.3.0"
-planning-with-constraints = { path = "../planning-with-constraints", develop = true }
+planning-with-constraints = { git = "https://github.com/Tass0sm/planning-with-constraints.git", rev = "e6c68d1b56c24044aaceceb8feddffa80e5e45f7" }
 
 
 [build-system]
